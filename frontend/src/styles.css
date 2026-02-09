@@ -1,0 +1,41 @@
+.app-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.messages-panel {
+  border: 1px solid #ccc;
+  padding: 10px;
+  max-height: 300px;
+  overflow-y: auto;
+  background: #f9f9f9;
+  margin-bottom: 20px;
+}
+
+.message {
+  padding: 5px;
+  margin: 5px 0;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+}
+
+.message.legit {
+  background-color: #e0ffe0;
+}
+
+.message.spam {
+  background-color: #ffe0e0;
+}
+
+.message.fraud {
+  background-color: #fff0b3;
+}
+
+.message.notification {
+  background-color: #e0f0ff;
+}
+
+.label {
+  font-weight: bold;
+}
